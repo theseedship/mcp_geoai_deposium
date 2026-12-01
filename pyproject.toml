@@ -23,7 +23,7 @@ dependencies = [
     "fastmcp==3.4.10",
     # Security floors for the shared HTTP/authentication dependency chain.
     # Keep these in package metadata as well as uv.lock, including for pip users.
-    "authlib>=1.9.1",
+    "authlib>=1.9.10",
     "certifi>=2026.10.18",
     "dnspython>=2.9.2",
     "joserfc>=1.7.6",
