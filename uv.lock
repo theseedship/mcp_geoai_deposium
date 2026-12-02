@@ -545,7 +545,7 @@ requires-dist = [
     { name = "setuptools", marker = "extra == 'ai'", specifier = ">=84.1.0" },
     { name = "setuptools", marker = "extra == 'patterns'", specifier = ">=84.1.0" },
     { name = "shapely", specifier = ">=2.1.0" },
-    { name = "so4gp", marker = "extra == 'patterns'", specifier = "==1.1.2" },
+    { name = "so4gp", marker = "extra == 'patterns'", specifier = "==1.1.4" },
     { name = "structlog", specifier = ">=24.0.0" },
     { name = "torch", marker = "(sys_platform == 'linux' and extra == 'ai') or (sys_platform == 'win32' and extra == 'ai')", specifier = ">=2.0.0", index = "https://download.pytorch.org/whl/cpu" },
     { name = "torch", marker = "(sys_platform == 'linux' and extra == 'patterns') or (sys_platform == 'win32' and extra == 'patterns')", specifier = "==2.13.0", index = "https://download.pytorch.org/whl/cpu" },
@@ -2467,7 +2467,7 @@ wheels = [
 
 [[package]]
 name = "so4gp"
-version = "1.1.2"
+version = "1.1.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "matplotlib" },
@@ -2481,9 +2481,9 @@ dependencies = [
     { name = "torch", version = "2.13.0", source = { registry = "https://pypi.org/simple" }, marker = "sys_platform != 'linux' and sys_platform != 'win32'" },
     { name = "torch", version = "2.13.0+cpu", source = { registry = "https://download.pytorch.org/whl/cpu" }, marker = "sys_platform == 'linux' or sys_platform == 'win32'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/82/44/1964fad6312988242c32c7bd2d64f6bc374558b31f4452d5ec75916d70f7/so4gp-1.1.2.tar.gz", hash = "sha256:2b0242a85ef47e3ec6f9ccf4e51e23e07b6c0e3d060fc4e4cb7f53d843b3fedd", size = 73863, upload-time = "2026-10-13T18:10:09.049Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/0a/10/3f31c410cbc552786fe634ece362b7f5796d1d285ceecc61d51260cf3bfd/so4gp-1.1.4.tar.gz", hash = "sha256:ece5df5ea404669abf3d320cd4bc192bbb9ea16c006cdd693b3e8c458da550e6", size = 81487, upload-time = "2026-11-20T13:02:49.256Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/10/bc/c534a2e5499ea564d2caf0c6482f3f41cdf1629f863f78f81e9378d77b7d/so4gp-1.1.2-py3-none-any.whl", hash = "sha256:40f623edb7c638f35210aeb5a2cc24d2449c70029aa9b026198290d41782b902", size = 85634, upload-time = "2026-10-13T18:10:07.709Z" },
+    { url = "https://files.pythonhosted.org/packages/34/fc/6cb65149d1ddf5d59b18e48ce741f77b7f70543b084f8ad4a656546b4d77/so4gp-1.1.4-py3-none-any.whl", hash = "sha256:f65b850c8a0dbcf38ed2cac5dea4d2c9b8dec8a2026fa3945a62190c6863a785", size = 88957, upload-time = "2026-11-20T13:02:47.795Z" },
 ]
 
 [[package]]

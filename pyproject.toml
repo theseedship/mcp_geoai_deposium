@@ -60,7 +60,7 @@ dependencies = [
 # selects the CPU Torch index below rather than its CUDA-bearing PyPI build.
 patterns = [
     # Pinned exactly: the adapter contract is verified against this upstream API.
-    "so4gp==1.1.2",
+    "so4gp==1.1.4",
     "pandas~=3.0.5",
     "torch==2.13.0",
     # Transitive scientific-runtime dependencies with security fixes.
